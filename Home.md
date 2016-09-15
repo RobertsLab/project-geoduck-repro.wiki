@@ -1,4 +1,24 @@
-Welcome to the project-geoduck-repro wiki!
+### Progress of maturation processes in the marine mollusc, Panopea generosa. Research Objectives:
+
+1) Identify proteins that play a role in geoduck reproductive maturation
+
+2) Characterize tissue specific transcriptomic resources for the geoduck
+
+
+
+---
+##### Notebook(s):
+- 
+
+##### Sample collection and DNA preparations:
+- 
+
+
+##### Sample collection date(s) and personnel:
+- 
+
+##### Sample(s):
+
 
 List of project samples: https://docs.google.com/spreadsheets/d/1FR7lH_SCV4KeG69HUwOIrYKCB6hprH8q3xa-XW_6VX4/edit?ts=57cf1b07#gid=0
 
