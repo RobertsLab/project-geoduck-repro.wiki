@@ -8,7 +8,9 @@
 
 ---
 ##### Notebook(s):
-- 
+- [Grace](http://genefish.wikispaces.com/Grace%27s+Notebook)
+
+- [Sam]()
 
 ##### Sample collection and DNA preparations:
 - 
