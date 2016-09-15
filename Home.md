@@ -12,10 +12,6 @@
 
 - [Sam](http://onsnetwork.org/kubu4/category/protein-expression-profiles-during-sexual-maturation-in-geoduck/)
 
-##### Sample collection and DNA preparations:
-- 
-
-
 ##### Sample collection date(s) and personnel:
 - 
 
