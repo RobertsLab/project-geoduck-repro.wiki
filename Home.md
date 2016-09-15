@@ -10,7 +10,7 @@
 ##### Notebook(s):
 - [Grace](http://genefish.wikispaces.com/Grace%27s+Notebook)
 
-- [Sam]()
+- [Sam](http://onsnetwork.org/kubu4/category/protein-expression-profiles-during-sexual-maturation-in-geoduck/)
 
 ##### Sample collection and DNA preparations:
 - 
