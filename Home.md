@@ -8,8 +8,8 @@
 
 ---
 ##### Notebook(s):
-- [Grace](http://genefish.wikispaces.com/Grace%27s+Notebook)
-
+- [Grace](https://genefish.wordpress.com/author/graceac9/)
+- [Grace _archived_](http://genefish.wikispaces.com/Grace%27s+Notebook)
 - [Sam](http://onsnetwork.org/kubu4/category/protein-expression-profiles-during-sexual-maturation-in-geoduck/)
 
 ##### Sample collection date(s) and personnel:
